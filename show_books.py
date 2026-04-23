@@ -5,7 +5,7 @@ def show():
     print("-" * 30)
 
     if not books:
-        print("No books available")
+        print("No books available...")
         return
 
     for name, data in books.items():
