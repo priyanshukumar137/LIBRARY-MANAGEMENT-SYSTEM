@@ -21,7 +21,7 @@ def return_book():
     book_name = input("Enter book name: ").upper()
 
     if book_name not in issued_books:
-        print("Book was not issued")
+        print("Book  not issued")
         return
 
     record = issued_books[book_name]
